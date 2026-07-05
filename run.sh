@@ -1,0 +1,1 @@
+sudo docker run -it     --cap-add=SYS_PTRACE     --security-opt seccomp=unconfined     --device=/dev/kfd     --device=/dev/dri     --group-add video     --ipc=host     --shm-size 8G -p 8000:8000 --mount type=bind,source=${HOME}/.cache/huggingface,target=/root/.cache/huggingface vllm-gemma4-31b
